@@ -6,6 +6,3 @@ Known devices:
   - `MobileWebTrial` - current mobile site.
   - `aSmartPhone8` - current mobile app.
   - `xExternalWebStations` - embedded players on stations' websites.
-
-The default is `aSmartPhone7a` as its streams are always the "happy
-path".
